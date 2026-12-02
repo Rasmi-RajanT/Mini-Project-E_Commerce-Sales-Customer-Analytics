@@ -1,6 +1,7 @@
 E Commerce-Sales-Customer-Analytics
+
 This project analyzes 5 years of sales data to understand sales trends, profit decline, order patterns and performance.
-Data was cleaned and transformed in Excel and visualized as am interactive Dashboard in Power BI.
+Data was cleaned and transformed in Excel and visualized as an interactive Dashboard in Power BI.
 
 The raw data and the Report file is there in the Google Drive link.
 
