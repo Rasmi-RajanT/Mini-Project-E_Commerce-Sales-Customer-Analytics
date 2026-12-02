@@ -1,4 +1,4 @@
-# Mini-Project-E Commerce-Sales-Customer-Analytics
+E Commerce-Sales-Customer-Analytics
 This project analyzes 5 years of sales data to understand sales trends, profit decline, order patterns and performance.
 Data was cleaned and transformed in Excel and visualized as am interactive Dashboard in Power BI.
 
